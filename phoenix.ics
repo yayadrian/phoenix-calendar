@@ -4,7 +4,7 @@ PRODID:-//Phoenix Leicester iCal//EN
 X-WR-CALNAME:Phoenix Leicester — What’s On
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-SUMMARY:A New Leaf (U)
+SUMMARY:A New Leaf (PG)
 DTSTART;TZID=Europe/London:20261221T180000
 DTEND;TZID=Europe/London:20261221T194200
 UID:36925fe0152f430f5ccec3430308f8343c040288@phoenix-leicester
@@ -135,17 +135,6 @@ LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14303805.
  TcsSection_974
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:De Gaulle: Liberté (15)
-DTSTART;TZID=Europe/London:20261210T133000
-DTEND;TZID=Europe/London:20261210T160900
-UID:a6159a55e3fead142f7d2b374ca254bc09f2bdf3@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14500023.
- TcsSection_4075334
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Die Hard (15)
@@ -1147,6 +1136,39 @@ DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
 LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14089140.
+ TcsSection_528
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NT Live Who’s Afraid of Virginia Woolf? (15)
+DTSTART;TZID=Europe/London:20270318T190000
+DTEND;TZID=Europe/London:20270318T224000
+UID:442e4b757734e836de14a2b9999de2e8313fddb5@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14559329.
+ TcsSection_528
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NT Live Who’s Afraid of Virginia Woolf? (15)
+DTSTART;TZID=Europe/London:20270321T140000
+DTEND;TZID=Europe/London:20270321T174000
+UID:92649337665243c3691a48673110adc9af1491fd@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14559331.
+ TcsSection_528
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NT Live Who’s Afraid of Virginia Woolf? (15)
+DTSTART;TZID=Europe/London:20270327T190000
+DTEND;TZID=Europe/London:20270327T224000
+UID:1642c9c5f3ac410a011db6624a65bcffa10e52d1@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14559334.
  TcsSection_528
 END:VEVENT
 BEGIN:VEVENT
