@@ -38,17 +38,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Behemoth! (15)
-DTSTART;TZID=Europe/London:20261211T123000
-DTEND;TZID=Europe/London:20261211T143400
-UID:d169dfb6bfc8f7e8ef068956a13e999dd24f55be@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14549451.
- TcsSection_4078727
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Behemoth! (15)
 DTSTART;TZID=Europe/London:20261212T173000
 DTEND;TZID=Europe/London:20261212T193400
 UID:63b09cdc57b2dace4950200bd544bf3a28a42a88@phoenix-leicester
@@ -622,28 +611,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Everybody Digs Bill Evans (15)
-DTSTART;TZID=Europe/London:20261211T123000
-DTEND;TZID=Europe/London:20261211T141200
-UID:8b402b03d8aea82489fc78fcf96e3d0737dc0371@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14549539.
- TcsSection_851
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Everybody Digs Bill Evans (15)
-DTSTART;TZID=Europe/London:20261211T174500
-DTEND;TZID=Europe/London:20261211T192700
-UID:853c4349f8964c0a1ef3c60d5c0752102517aeb6@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14297594.
- TcsSection_4078727
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Everybody Digs Bill Evans (15)
 DTSTART;TZID=Europe/London:20261212T150000
 DTEND;TZID=Europe/London:20261212T164200
 UID:81ba9ee8b38e266d00eeac0a27173e39a2101427@phoenix-leicester
@@ -751,17 +718,6 @@ LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14238959.
  TcsSection_4078727
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:I See Buildings Fall Like Lightning (15)
-DTSTART;TZID=Europe/London:20261211T204500
-DTEND;TZID=Europe/London:20261211T223400
-UID:fac99a4631c715c5588b971083cac5f2b850094d@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14549461.
- TcsSection_851
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:I See Buildings Fall Like Lightning (15)
@@ -1117,17 +1073,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Minotaur (15)
-DTSTART;TZID=Europe/London:20261211T171500
-DTEND;TZID=Europe/London:20261211T193000
-UID:973dd02fb136292459d2956736d595567b9d3213@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14549471.
- TcsSection_4075334
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Minotaur (15)
 DTSTART;TZID=Europe/London:20261212T150000
 DTEND;TZID=Europe/London:20261212T171500
 UID:a02f82ca05271820f39870b5e2c3e7a00f66c5ba@phoenix-leicester
@@ -1183,17 +1128,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Misty Green (15)
-DTSTART;TZID=Europe/London:20261211T201500
-DTEND;TZID=Europe/London:20261211T215800
-UID:f114f7c638ac732706b01ffc2ed3db1bc79de02f@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14456514.
- TcsSection_4075334
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Misty Green (15)
 DTSTART;TZID=Europe/London:20261212T173000
 DTEND;TZID=Europe/London:20261212T191300
 UID:ed7c1ba04fb55c89cab43cb9463ab1345c77dfb8@phoenix-leicester
@@ -1212,17 +1146,6 @@ DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
 LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14456522.
- TcsSection_851
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mystery Film (18)
-DTSTART;TZID=Europe/London:20261211T181500
-DTEND;TZID=Europe/London:20261211T194500
-UID:c4db35911032415a7f90c0c93614559f0f62cf0c@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14173040.
  TcsSection_851
 END:VEVENT
 BEGIN:VEVENT
@@ -1491,17 +1414,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Onwards and Sideways (15)
-DTSTART;TZID=Europe/London:20261211T153000
-DTEND;TZID=Europe/London:20261211T172400
-UID:1132eb1be6649152b81e2409b381f6a65ccd5923@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14471610.
- TcsSection_528
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Onwards and Sideways (15)
 DTSTART;TZID=Europe/London:20261212T144500
 DTEND;TZID=Europe/London:20261212T163900
 UID:bbcee7898942cd794b59b0f5473f2bde30d16f1a@phoenix-leicester
@@ -1664,17 +1576,6 @@ LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14456692.
  TcsSection_4075334
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Solve-Along-A-Murder-She-Wrote (15)
-DTSTART;TZID=Europe/London:20261211T193000
-DTEND;TZID=Europe/London:20261211T213000
-UID:d0c2f4ebade89ac5ea1d7f7b12a96f8d931b59c5@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_13773174.
- TcsSection_528
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Some-Antics Spoken Word 12+ (12+)
@@ -1928,28 +1829,6 @@ LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14569957.
  TcsSection_528
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Further Mis-Adventures of Cliff Booth (15)
-DTSTART;TZID=Europe/London:20261211T150000
-DTEND;TZID=Europe/London:20261211T172200
-UID:162273a5baea5c3e55cd553245eeeb2b7f89b3be@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14450018.
- TcsSection_851
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Further Mis-Adventures of Cliff Booth (15)
-DTSTART;TZID=Europe/London:20261211T201500
-DTEND;TZID=Europe/London:20261211T223700
-UID:3c2dd7ac02efdd470a7a92446035eb5172dab1fc@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14450020.
- TcsSection_4078727
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Further Mis-Adventures of Cliff Booth (15)
@@ -2371,17 +2250,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Whispers in the Woods (U)
-DTSTART;TZID=Europe/London:20261211T151500
-DTEND;TZID=Europe/London:20261211T164800
-UID:e5a7ea111cc152e0b13b49434bfe82bebcd73b91@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14297590.
- TcsSection_4078727
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Whispers in the Woods (U)
 DTSTART;TZID=Europe/London:20261212T120000
 DTEND;TZID=Europe/London:20261212T133300
 UID:48dd497fe2563c46615cc0ba6338ae29dd6accd0@phoenix-leicester
@@ -2434,17 +2302,6 @@ LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14297592.
  TcsSection_4078727
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:You Can See Everything (15)
-DTSTART;TZID=Europe/London:20261211T133000
-DTEND;TZID=Europe/London:20261211T162400
-UID:09df3d5a2ba4f8372d6034f8a83272e66a1e6793@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14549441.
- TcsSection_4075334
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:You Can See Everything (15)
