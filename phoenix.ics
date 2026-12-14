@@ -38,17 +38,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Behemoth! (15)
-DTSTART;TZID=Europe/London:20261213T154500
-DTEND;TZID=Europe/London:20261213T174900
-UID:ba0ed529ce8b6f0cc016a70fbe4ce7b6278fe002@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14549455.
- TcsSection_851
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Behemoth! (15)
 DTSTART;TZID=Europe/London:20261214T130000
 DTEND;TZID=Europe/London:20261214T150400
 UID:0ad83da936a010e7a5fa43fed52baf5ef94f47eb@phoenix-leicester
@@ -347,17 +336,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Elf (PG)
-DTSTART;TZID=Europe/London:20261213T133000
-DTEND;TZID=Europe/London:20261213T150800
-UID:8cc1154a64a433ebaad74e021cb0b29cce6e87fc@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14297549.
- TcsSection_4078727
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elf (PG)
 DTSTART;TZID=Europe/London:20261219T121500
 DTEND;TZID=Europe/London:20261219T135300
 UID:c0c5e9ebcdcbc04ee55a439b4ff7825a3d55e6a8@phoenix-leicester
@@ -600,28 +578,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Everybody Digs Bill Evans (15)
-DTSTART;TZID=Europe/London:20261213T113000
-DTEND;TZID=Europe/London:20261213T131200
-UID:96ca72da850fa68ec4b4ca39e81ecd4b4ce0bcf0@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14549741.
- TcsSection_528
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Everybody Digs Bill Evans (15)
-DTSTART;TZID=Europe/London:20261213T160000
-DTEND;TZID=Europe/London:20261213T174200
-UID:a41cdfa3decc5ab699ff510309b12d401ff1aed7@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14297555.
- TcsSection_4078727
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Everybody Digs Bill Evans (15)
 DTSTART;TZID=Europe/London:20261214T133000
 DTEND;TZID=Europe/London:20261214T151200
 UID:352b1f3dc28ef09042e6c69049a44817910e2bea@phoenix-leicester
@@ -646,12 +602,78 @@ BEGIN:VEVENT
 SUMMARY:Everybody Digs Bill Evans (15)
 DTSTART;TZID=Europe/London:20261217T130000
 DTEND;TZID=Europe/London:20261217T144200
-UID:3456be91ff7ce4111355d21848a4d56eea5302b7@phoenix-leicester
+UID:c765d130710fe6744251a4263df641da4de834e7@phoenix-leicester
 DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
 LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14297598.
+ TcsSection_851
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Everybody Digs Bill Evans (15)
+DTSTART;TZID=Europe/London:20261218T150000
+DTEND;TZID=Europe/London:20261218T164200
+UID:6228a3cde3173a791f8527246ea9b3b1e1cdc8b3@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602603.
+ TcsSection_4078727
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Everybody Digs Bill Evans (15)
+DTSTART;TZID=Europe/London:20261219T194500
+DTEND;TZID=Europe/London:20261219T212700
+UID:f708e0582afd802c0b2b8247ae73ad6220856051@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602605.
+ TcsSection_851
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Everybody Digs Bill Evans (15)
+DTSTART;TZID=Europe/London:20261220T174500
+DTEND;TZID=Europe/London:20261220T192700
+UID:a5449bcdadc5ff004dcea7c55f85e9b1c9edfb33@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602607.
+ TcsSection_4078727
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Everybody Digs Bill Evans (15)
+DTSTART;TZID=Europe/London:20261221T203000
+DTEND;TZID=Europe/London:20261221T221200
+UID:7343934e7f89e3c00f78744ec5d658e52f4f25d9@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602609.
  TcsSection_4075334
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Everybody Digs Bill Evans (15)
+DTSTART;TZID=Europe/London:20261222T203000
+DTEND;TZID=Europe/London:20261222T221200
+UID:ac7c937766709e858fc7e846e9750a8a999a595d@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602611.
+ TcsSection_851
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Everybody Digs Bill Evans (15)
+DTSTART;TZID=Europe/London:20261223T190000
+DTEND;TZID=Europe/London:20261223T204200
+UID:8e8df296c75d566f7340cbf60c649dcbeb96e776@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602640.
+ TcsSection_4078727
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ghost School + Director Q&A (18)
@@ -688,17 +710,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:I See Buildings Fall Like Lightning (15)
-DTSTART;TZID=Europe/London:20261213T183000
-DTEND;TZID=Europe/London:20261213T201900
-UID:26df2e4d583388fba34fe889022da7a0a1cfa828@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14549465.
- TcsSection_851
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:I See Buildings Fall Like Lightning (15)
 DTSTART;TZID=Europe/London:20261214T201500
 DTEND;TZID=Europe/London:20261214T220400
 UID:6b4f44b6bd2c6845b604fa5745bb3713a322db93@phoenix-leicester
@@ -712,12 +723,12 @@ BEGIN:VEVENT
 SUMMARY:I See Buildings Fall Like Lightning (15)
 DTSTART;TZID=Europe/London:20261217T153000
 DTEND;TZID=Europe/London:20261217T171900
-UID:2f0d82db4c534ec3f9d836b9bfbb965c152fd4b5@phoenix-leicester
+UID:c8206e9e7419dbae584855f6693c9363a0b43b5d@phoenix-leicester
 DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
 LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14549779.
- TcsSection_4075334
+ TcsSection_851
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:I See Buildings Fall Like Lightning (15)
@@ -762,6 +773,17 @@ LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14238907.
  TcsSection_851
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:It’s a Wonderful Life – 4K 80th Anniversary (U)
+DTSTART;TZID=Europe/London:20261218T200000
+DTEND;TZID=Europe/London:20261218T221000
+UID:684e45b81ab621db537d7523f640d2b93ea2c93d@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602664.
+ TcsSection_4078727
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:It’s a Wonderful Life – 4K 80th Anniversary (U)
@@ -1026,17 +1048,6 @@ LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_13255669.
  TcsSection_528
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Minotaur (15)
-DTSTART;TZID=Europe/London:20261213T114500
-DTEND;TZID=Europe/London:20261213T140000
-UID:24f831acde038680b6b176f5316da991619ad10d@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14549475.
- TcsSection_4075334
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Minotaur (15)
@@ -1337,17 +1348,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Onwards and Sideways (15)
-DTSTART;TZID=Europe/London:20261213T150000
-DTEND;TZID=Europe/London:20261213T165400
-UID:b26cfa12ef79ac514d2017c84879830454977efd@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14471614.
- TcsSection_4075334
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Onwards and Sideways (15)
 DTSTART;TZID=Europe/London:20261214T173000
 DTEND;TZID=Europe/London:20261214T192400
 UID:85102baffb07e55b10da86a5a5b552c74c695fbe@phoenix-leicester
@@ -1361,11 +1361,55 @@ BEGIN:VEVENT
 SUMMARY:Onwards and Sideways (15)
 DTSTART;TZID=Europe/London:20261217T133000
 DTEND;TZID=Europe/London:20261217T152400
-UID:a84e7ec549b69ff2a138f15c843db8c96a184b71@phoenix-leicester
+UID:92f878502b06a5455e36068f166dba66f2d0c0c5@phoenix-leicester
 DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
 LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14471618.
+ TcsSection_4075334
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Onwards and Sideways (15)
+DTSTART;TZID=Europe/London:20261218T133000
+DTEND;TZID=Europe/London:20261218T152400
+UID:fbc22f75328f34e8129f4041a1d17546196c2426@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602615.
+ TcsSection_4075334
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Onwards and Sideways (15)
+DTSTART;TZID=Europe/London:20261220T150000
+DTEND;TZID=Europe/London:20261220T165400
+UID:2f0dc6aa90601d29fda826af6925b9d1357c9248@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602619.
+ TcsSection_4078727
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Onwards and Sideways (15)
+DTSTART;TZID=Europe/London:20261221T151500
+DTEND;TZID=Europe/London:20261221T170900
+UID:f6c298daacfb2237b9816359f4d93a4403220bbf@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602621.
+ TcsSection_4078727
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Onwards and Sideways (15)
+DTSTART;TZID=Europe/London:20261222T123000
+DTEND;TZID=Europe/London:20261222T142400
+UID:5b5508aaa94eccc2b2c661f9c695d8561f9f3cb8@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602623.
  TcsSection_851
 END:VEVENT
 BEGIN:VEVENT
@@ -1721,26 +1765,1412 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  TcsSection_528
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Further Mis-Adventures of Cliff Booth (15)
-DTSTART;TZID=Europe/London:20261213T123000
-DTEND;TZID=Europe/London:20261213T145200
-UID:bc1d0f0b298b5e197906191962c97996d7338ccc@phoenix-leicester
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270130T120000
+DTEND;TZID=Europe/London:20270130T133000
+UID:340c0883c5aab2e9ddf08dbfd89cfc2c6c632725@phoenix-leicester
 DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
 LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14450034.
- TcsSection_851
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564299.
+ TcsSection_14561954
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Further Mis-Adventures of Cliff Booth (15)
-DTSTART;TZID=Europe/London:20261213T174500
-DTEND;TZID=Europe/London:20261213T200700
-UID:963930b0daa967d4e39147c5cee52b85d1e3ae63@phoenix-leicester
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270130T133000
+DTEND;TZID=Europe/London:20270130T150000
+UID:5320262e6df4f0ffbeb2ac11eab98ba78f7f9779@phoenix-leicester
 DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
 LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14450024.
- TcsSection_4075334
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564301.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270130T153000
+DTEND;TZID=Europe/London:20270130T170000
+UID:a16b7f1e8bf4d6f55255337dd168887969f4e845@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564303.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270130T170000
+DTEND;TZID=Europe/London:20270130T183000
+UID:aec6866209f59081d026a502726f0e70eea588b3@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564305.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270131T120000
+DTEND;TZID=Europe/London:20270131T133000
+UID:a69bb64f75da5a9ad002f8eb7e5e08a2a04fd960@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564291.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270131T133000
+DTEND;TZID=Europe/London:20270131T150000
+UID:a9dc32898ead30474c45bc2cf713a0b5b6652030@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564293.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270131T153000
+DTEND;TZID=Europe/London:20270131T170000
+UID:ef92adefa9b54abd6980c659eca13caca8d43542@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564295.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270131T170000
+DTEND;TZID=Europe/London:20270131T183000
+UID:d00c0dde9f3621bdb7202ea2ccc4d6d5e1ed9863@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564297.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270201T143000
+DTEND;TZID=Europe/London:20270201T160000
+UID:48d7a4d7743b7c511578f3c008e21d98eeb513e7@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564505.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270201T160000
+DTEND;TZID=Europe/London:20270201T173000
+UID:ba72880e5db39ddea837cdbd0c598abe0a7efe8c@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564507.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270201T180000
+DTEND;TZID=Europe/London:20270201T193000
+UID:01f3ee49242cc551fe64e0a88b04a281960e664a@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564509.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270201T193000
+DTEND;TZID=Europe/London:20270201T210000
+UID:f7d00cc78b3477b2f47c18980f7f7c345fbea790@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564511.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270204T143000
+DTEND;TZID=Europe/London:20270204T160000
+UID:46aef78b995959940fc6a56e58c53d7542e8ec6b@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564513.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270204T160000
+DTEND;TZID=Europe/London:20270204T173000
+UID:b97e4bf2711c566adce6fe83570a7ac8b3da32cb@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564515.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270204T180000
+DTEND;TZID=Europe/London:20270204T193000
+UID:1a47cfaf999bd147d22c85aaa5256f2b88a76db6@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564517.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270204T193000
+DTEND;TZID=Europe/London:20270204T210000
+UID:3dad16de9a7ebd9584653a48bfb31e69e3ed6f7a@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564519.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270205T143000
+DTEND;TZID=Europe/London:20270205T160000
+UID:57dcbf98e2942222df044ff8d0a36a1239ceb856@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564521.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270205T160000
+DTEND;TZID=Europe/London:20270205T173000
+UID:6532245bc2684a534f3e622bbc7a8e082bbd390e@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564523.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270205T180000
+DTEND;TZID=Europe/London:20270205T193000
+UID:9fcfebcb5ce543f285fea3340639738c521eca9b@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564525.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270205T193000
+DTEND;TZID=Europe/London:20270205T210000
+UID:43445a8cdef216333097541c93c7fc7be88ef460@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564527.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270206T120000
+DTEND;TZID=Europe/London:20270206T133000
+UID:07ccf565d8d01571abb42168d6c15affc7a3f898@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564314.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270206T133000
+DTEND;TZID=Europe/London:20270206T150000
+UID:27726ece68c23513b2a201c01cd9c3b222d32cd7@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564316.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270206T153000
+DTEND;TZID=Europe/London:20270206T170000
+UID:5279a6ba9b792463a42f1a439f47d25cfdcee67c@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564318.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270206T170000
+DTEND;TZID=Europe/London:20270206T183000
+UID:7ed23acb80d11f3b8a484edbbd70b1994f5fb740@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564320.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270207T120000
+DTEND;TZID=Europe/London:20270207T133000
+UID:165d789193bb1ae38ce4de47dba8479e21168874@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564322.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270207T133000
+DTEND;TZID=Europe/London:20270207T150000
+UID:18e3957569a4c7249e2f43ef73c3cf1094b85617@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564324.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270207T153000
+DTEND;TZID=Europe/London:20270207T170000
+UID:ef6927cc5543bb42a51262474e32ba625bdbab24@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564326.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270207T170000
+DTEND;TZID=Europe/London:20270207T183000
+UID:61ef10b5183c71dace47086bfb10347d0c2afca0@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564328.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270208T143000
+DTEND;TZID=Europe/London:20270208T160000
+UID:31471c7bbc2d192511a0b595105742e34b4ecdf8@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564530.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270208T160000
+DTEND;TZID=Europe/London:20270208T173000
+UID:9f6032ed295bf0273c39561ae71f2c6a88403c22@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564532.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270208T180000
+DTEND;TZID=Europe/London:20270208T193000
+UID:a3c25fdaf7d3bed7e6768903b9581634d4232926@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564534.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270208T193000
+DTEND;TZID=Europe/London:20270208T210000
+UID:e42d27274b38327ed159de3662fea15fe2f3710f@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564536.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270211T143000
+DTEND;TZID=Europe/London:20270211T160000
+UID:1cd76ef5b23e5eb351eb4d21bc150ae9a69f4f14@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564538.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270211T160000
+DTEND;TZID=Europe/London:20270211T173000
+UID:106700960036b44fc6f6a79dd873b40cc3fa8348@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564540.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270211T180000
+DTEND;TZID=Europe/London:20270211T193000
+UID:cbd7a7763a4459a93d070930eff802148182db5f@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564542.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270211T193000
+DTEND;TZID=Europe/London:20270211T210000
+UID:b9b4083ce5fde20bcb575acddb6ecb3a5d7887be@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564544.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270212T143000
+DTEND;TZID=Europe/London:20270212T160000
+UID:04e5e11b3de4d2fcc9cc2785239ea81ddb5b6ca5@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564546.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270212T160000
+DTEND;TZID=Europe/London:20270212T173000
+UID:fc4c2667770edc75d24042291fa1c4c4785ef53f@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564548.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270212T180000
+DTEND;TZID=Europe/London:20270212T193000
+UID:4c61c9eb2dfb72e5ac3c7cf5a386769f34faf246@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564550.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270212T193000
+DTEND;TZID=Europe/London:20270212T210000
+UID:5c42ccb8246e26e587ab60d465ca29c5e1e4dab8@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564552.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270213T120000
+DTEND;TZID=Europe/London:20270213T133000
+UID:e937e2631e4797febd1560fb846677c73424c91b@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564330.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270213T133000
+DTEND;TZID=Europe/London:20270213T150000
+UID:bceb843d2322a4257b72453b58e254348b73e209@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564332.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270213T153000
+DTEND;TZID=Europe/London:20270213T170000
+UID:6a4712dc7e71fdb89dafb3e31a2896aa76024ed3@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564334.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270213T170000
+DTEND;TZID=Europe/London:20270213T183000
+UID:db88385f3cbafea5d6a1cb6007b626602c0a1537@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564336.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270214T120000
+DTEND;TZID=Europe/London:20270214T133000
+UID:9c632cdfecd2e8723b219a4866d5b9c5b15b0da9@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564340.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270214T133000
+DTEND;TZID=Europe/London:20270214T150000
+UID:c0b1d58ce3aabaaa8c07c9ab8a88fb293e5abdeb@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564342.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270214T153000
+DTEND;TZID=Europe/London:20270214T170000
+UID:c245823e7709a23a5fe9d2d87c35c58b69bbd431@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564344.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270214T170000
+DTEND;TZID=Europe/London:20270214T183000
+UID:c2e48bba39d1de279f78b97f64f14941e594d44f@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564346.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270215T143000
+DTEND;TZID=Europe/London:20270215T160000
+UID:f6824620322f67c91deecea7b262f2dddb2dcff9@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564554.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270215T160000
+DTEND;TZID=Europe/London:20270215T173000
+UID:d0b08949c7c4ffb7d4b4de3ec3864d2058d0cefb@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564556.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270215T180000
+DTEND;TZID=Europe/London:20270215T193000
+UID:3257814364e45bf61ad26e3075082019be636e9f@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564558.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270215T193000
+DTEND;TZID=Europe/London:20270215T210000
+UID:567a8a9f547d1d4e4a0ab3a80e2ec4d90b9c48c6@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564560.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270218T143000
+DTEND;TZID=Europe/London:20270218T160000
+UID:4d00be5ccbcacd90dd1c968e5c13c4975f148ba9@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564562.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270218T160000
+DTEND;TZID=Europe/London:20270218T173000
+UID:e4865f933f408d72aaa494e0204146e5f1382138@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564564.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270218T180000
+DTEND;TZID=Europe/London:20270218T193000
+UID:a4043cf294067afd477a0aaffb4995a0d5c258ba@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564566.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270218T193000
+DTEND;TZID=Europe/London:20270218T210000
+UID:3f0b3d7888d5aa535710e7d282655de92c9029d4@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564568.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270219T143000
+DTEND;TZID=Europe/London:20270219T160000
+UID:358109ce151a2b5ccae7ddd0cdfcb207ae0cbeb7@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564574.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270219T160000
+DTEND;TZID=Europe/London:20270219T173000
+UID:a5c327ddaf3bea52206a59407b0b07363ab584bf@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564576.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270219T180000
+DTEND;TZID=Europe/London:20270219T193000
+UID:ec2a886dca8bb1f420e2e443b49a231cded64d21@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564578.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270219T193000
+DTEND;TZID=Europe/London:20270219T210000
+UID:6363c760fe382d3f0abd1a94163f81f76b9effae@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564580.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270220T120000
+DTEND;TZID=Europe/London:20270220T133000
+UID:72e7352238f98a96eb1dc09ae9510646272d3a78@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564348.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270220T133000
+DTEND;TZID=Europe/London:20270220T150000
+UID:5014e42520ff5e2270f07b25277d7a71cf2155f8@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564350.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270220T153000
+DTEND;TZID=Europe/London:20270220T170000
+UID:d0645e1d6ff6b8fe137103bd43e1c704dbcdfac8@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564352.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270220T170000
+DTEND;TZID=Europe/London:20270220T183000
+UID:96530b7d8a42a096ef21ff6c3c5a587d1a5a5d51@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564354.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270221T120000
+DTEND;TZID=Europe/London:20270221T133000
+UID:e77c35ed667834f5cd4c58a8c519cbcc86e8de10@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564359.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270221T133000
+DTEND;TZID=Europe/London:20270221T150000
+UID:9defab9f6222b97438af230a6b8f9f4347250b14@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564361.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270221T153000
+DTEND;TZID=Europe/London:20270221T170000
+UID:5e3ecdcabd460356649da291a639f73e1c6a58c4@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564363.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270221T170000
+DTEND;TZID=Europe/London:20270221T183000
+UID:b6fb956848f4df987328b2dc8c73b18717316422@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564365.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270222T143000
+DTEND;TZID=Europe/London:20270222T160000
+UID:d8418ebddc6bfe5ec556b6b7d075fce7cfdf8556@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564582.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270222T160000
+DTEND;TZID=Europe/London:20270222T173000
+UID:5dd797908bc41cef70baf94ac85cdbaa6e7f4a53@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564584.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270222T180000
+DTEND;TZID=Europe/London:20270222T193000
+UID:0fc4ca6c33a530e5d766e4ceb2bc230f21b53656@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564586.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270222T193000
+DTEND;TZID=Europe/London:20270222T210000
+UID:3d128a15ebb0f310eba3d3709ddb5de42fd68429@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564588.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270225T143000
+DTEND;TZID=Europe/London:20270225T160000
+UID:b55fd86e6dc74bed01549213621e9a358728d210@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564590.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270225T160000
+DTEND;TZID=Europe/London:20270225T173000
+UID:3c8b90e2d84b35fed3499a9134588bbf8c1274c7@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564592.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270225T180000
+DTEND;TZID=Europe/London:20270225T193000
+UID:10f28cbb71fc0b914939d62c4602dbe5e4d3039c@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564594.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270225T193000
+DTEND;TZID=Europe/London:20270225T210000
+UID:555c50f2bc7c12e6588fca6ad697cda329dc2540@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564596.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270226T143000
+DTEND;TZID=Europe/London:20270226T160000
+UID:430f7a8de71a7f82590f04ec409a6132be7f742b@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564598.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270226T160000
+DTEND;TZID=Europe/London:20270226T173000
+UID:49e76cdf31288c99c54b0805b43b9aa8c36f5428@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564600.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270226T180000
+DTEND;TZID=Europe/London:20270226T193000
+UID:5ef9461e610b44ac86505cd48798c47a34c583b1@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564602.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270226T193000
+DTEND;TZID=Europe/London:20270226T210000
+UID:8ed1c1112c78f7fbd99da6ffe0bcd67dae55bb83@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564604.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270227T120000
+DTEND;TZID=Europe/London:20270227T133000
+UID:0ed9f071b16c7f57c26254ed127a13387f8f112a@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564374.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270227T133000
+DTEND;TZID=Europe/London:20270227T150000
+UID:44e9d6be42dd9b179dbbb2fdf7dd0933317da7c0@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564376.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270227T153000
+DTEND;TZID=Europe/London:20270227T170000
+UID:96e868b37698bddcb34335e9fb1ebfa1efd85bf2@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564378.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270227T170000
+DTEND;TZID=Europe/London:20270227T183000
+UID:b94b94c398b24907eab34062956993411dce11f8@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564380.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270228T120000
+DTEND;TZID=Europe/London:20270228T133000
+UID:8facdbd388d677e1fc98551ec3e537c5faebce5a@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564401.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270228T133000
+DTEND;TZID=Europe/London:20270228T150000
+UID:7001d688643427a2c6e8a1e1c3471c2098a504dc@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564403.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270228T153000
+DTEND;TZID=Europe/London:20270228T170000
+UID:e62311861441767e31caab78bbed9e590383d20b@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564405.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270228T170000
+DTEND;TZID=Europe/London:20270228T183000
+UID:57ae91068e4ca0f32f9019300885aa2d7d9b1011@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564407.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270301T143000
+DTEND;TZID=Europe/London:20270301T160000
+UID:8f37850c570ffe6b458b42508393c08eac6e8efb@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564606.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270301T160000
+DTEND;TZID=Europe/London:20270301T173000
+UID:f5dbe7e0e01fce30953ed049cddda564debc1034@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564608.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270301T180000
+DTEND;TZID=Europe/London:20270301T193000
+UID:bd8c8315b5f0dd6d7357e128dc616ea24de109cd@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564610.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270301T193000
+DTEND;TZID=Europe/London:20270301T210000
+UID:1304538c2b07a237556aa18ebcca29b5c2fb60a5@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564612.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270304T143000
+DTEND;TZID=Europe/London:20270304T160000
+UID:5064971c86fe1d622a3d7b4d8f35df9ccd331421@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564705.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270304T160000
+DTEND;TZID=Europe/London:20270304T173000
+UID:576e3c7630a2e9c75fb9a63142736f522bcfc035@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564707.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270304T180000
+DTEND;TZID=Europe/London:20270304T193000
+UID:6c16f7919cfdce8c18e31fecf4e319dae634b61f@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564709.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270304T193000
+DTEND;TZID=Europe/London:20270304T210000
+UID:fbaf43ebc9feb6fe9b33e6063294ac7917e79043@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564711.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270305T143000
+DTEND;TZID=Europe/London:20270305T160000
+UID:1a1dc802061b5dde4c28ee94d3714799e8cca487@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564713.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270305T160000
+DTEND;TZID=Europe/London:20270305T173000
+UID:4801ff30e6a2da9ccadfd93b26c867d920342348@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564715.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270305T180000
+DTEND;TZID=Europe/London:20270305T193000
+UID:fc8d8c2b47782f7f5cf090f5db7b89eb72efd0ce@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564717.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270305T193000
+DTEND;TZID=Europe/London:20270305T210000
+UID:8aa76c33eadf00cb62935dd783298674d8df7968@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564719.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270306T120000
+DTEND;TZID=Europe/London:20270306T133000
+UID:3dbafd3a30c457896d77fd1afbc13244785e0ed0@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564409.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270306T133000
+DTEND;TZID=Europe/London:20270306T150000
+UID:c699e1c218fe740c8d297ecc9f8855cb047b8e6a@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564411.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270306T153000
+DTEND;TZID=Europe/London:20270306T170000
+UID:25ec9961ef6cff70560737ea041a755169c250a4@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564413.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270306T170000
+DTEND;TZID=Europe/London:20270306T183000
+UID:04320f23de1bb8452e6e5c859f1a1938e46e8770@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564415.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270307T120000
+DTEND;TZID=Europe/London:20270307T133000
+UID:4cd7f9387e4c2f26aadd1aa804d462c058464f3d@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564422.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270307T133000
+DTEND;TZID=Europe/London:20270307T150000
+UID:4d0e6ad3dc107a11397b0f9df3e270afcdc90aa3@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564424.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270307T153000
+DTEND;TZID=Europe/London:20270307T170000
+UID:aa1c53a5bdc21218c423d3b7a703097d43eda4d1@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564426.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270307T170000
+DTEND;TZID=Europe/London:20270307T183000
+UID:5b26114ca6f9326847f1bce871b75e7d88b7156e@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564428.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270308T143000
+DTEND;TZID=Europe/London:20270308T160000
+UID:04f75dcd0e70da9ec7290d97cba55ed4f1a947ae@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564721.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270308T160000
+DTEND;TZID=Europe/London:20270308T173000
+UID:e2d82a01cceffe998d0c59e4963125280ec0f075@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564723.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270308T180000
+DTEND;TZID=Europe/London:20270308T193000
+UID:3daef4af658b51186a3d85ab5aadbd6ff8f97d58@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564725.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270308T193000
+DTEND;TZID=Europe/London:20270308T210000
+UID:668723f11584b2184089c6019c41f3894806b48a@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564727.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270311T143000
+DTEND;TZID=Europe/London:20270311T160000
+UID:61b9c462f6fc6d5c0bc7304d9fc845d468692977@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564730.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270311T160000
+DTEND;TZID=Europe/London:20270311T173000
+UID:71e57ccb338bcd205966d4ab86a407f598fceb17@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564732.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270311T180000
+DTEND;TZID=Europe/London:20270311T193000
+UID:3b5067e644af1071fa9214945d1abb66edeb1b2c@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564734.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270311T193000
+DTEND;TZID=Europe/London:20270311T210000
+UID:81761adda684ded1a0b65a8873cb75b48e3e4a02@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564736.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270312T143000
+DTEND;TZID=Europe/London:20270312T160000
+UID:d78acc41c65a0dbbddf2c1908454a92a5de668b8@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564745.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270312T160000
+DTEND;TZID=Europe/London:20270312T173000
+UID:5fce71778a1c64af2cea732f8fa495e4548356de@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564747.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270312T180000
+DTEND;TZID=Europe/London:20270312T193000
+UID:aac592434af3d392db1f352ebce0fa0074132ee0@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564749.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270312T193000
+DTEND;TZID=Europe/London:20270312T210000
+UID:56d8c786212c1f90d841fc1911852b972564a0d8@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564751.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270313T120000
+DTEND;TZID=Europe/London:20270313T133000
+UID:54f620d2f8458f94680debd162672ab60f3f403d@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564430.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270313T133000
+DTEND;TZID=Europe/London:20270313T150000
+UID:c36fde61473cc285000cebfd66702a7ac775cdb4@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564432.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270313T153000
+DTEND;TZID=Europe/London:20270313T170000
+UID:0135daf4ff2389e4a2da05a1beb90db2e3c01c77@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564434.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270313T170000
+DTEND;TZID=Europe/London:20270313T183000
+UID:bd07106ac194b863a10bde0f4952ef7979724952@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564436.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270314T120000
+DTEND;TZID=Europe/London:20270314T133000
+UID:7fe9172e32911ca7600004f54b85ef8f7e7348b2@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564439.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270314T133000
+DTEND;TZID=Europe/London:20270314T150000
+UID:caade2573a396d38dd7399fddae97a925b1b55da@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564441.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270314T153000
+DTEND;TZID=Europe/London:20270314T170000
+UID:849b1428cc0d6f6dfa973c5bca3082d6bfa36f83@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564443.
+ TcsSection_14561954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fairytale of Jesse Ford 16+ (16+)
+DTSTART;TZID=Europe/London:20270314T170000
+DTEND;TZID=Europe/London:20270314T183000
+UID:c1af563c81d06b31a2b19a9284e98d0ecedb738a@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14564445.
+ TcsSection_14561954
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Further Mis-Adventures of Cliff Booth (15)
@@ -1843,17 +3273,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Nightmare Before Christmas (PG)
-DTSTART;TZID=Europe/London:20261213T113000
-DTEND;TZID=Europe/London:20261213T124600
-UID:bdd4fc3f1c4c4a5d22b1c9ebc14412401f788519@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14297551.
- TcsSection_4078727
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Nightmare Before Christmas (PG)
 DTSTART;TZID=Europe/London:20261219T144500
 DTEND;TZID=Europe/London:20261219T160100
 UID:197220350cb887443c62cb540378c539847d51eb@phoenix-leicester
@@ -1862,17 +3281,6 @@ LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14238955.
  TcsSection_4078727
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:RBO: The Nutcracker (12A)
-DTSTART;TZID=Europe/London:20261213T140000
-DTEND;TZID=Europe/London:20261213T173000
-UID:18b855bebccc8e8e9fdbbadf1adc9f45b30c7060@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_13255531.
- TcsSection_528
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Polar Express (U)
@@ -1928,17 +3336,6 @@ LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14456490.
  TcsSection_4078727
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:THIS SYMPHONY MAY CONTAIN HOPE. (12A)
-DTSTART;TZID=Europe/London:20261213T181500
-DTEND;TZID=Europe/London:20261213T203000
-UID:13bc835528601741e02d14f45763d4fb5150de93@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14457085.
- TcsSection_528
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tokyo Godfathers (12A)
@@ -2096,17 +3493,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Whispers in the Woods (U)
-DTSTART;TZID=Europe/London:20261213T183000
-DTEND;TZID=Europe/London:20261213T200300
-UID:37b0e4578094939af3fa70ad0c698d51386ef781@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14297553.
- TcsSection_4078727
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Whispers in the Woods (U)
 DTSTART;TZID=Europe/London:20261214T173000
 DTEND;TZID=Europe/London:20261214T190300
 UID:7ee90837ee02744a3c7112a783c1ca09a6d480c6@phoenix-leicester
@@ -2125,6 +3511,50 @@ DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
 LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14297592.
+ TcsSection_4078727
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Whispers in the Woods (U)
+DTSTART;TZID=Europe/London:20261218T124500
+DTEND;TZID=Europe/London:20261218T141800
+UID:ed0b2aa040230ad8cb0220fc3d4e5f36669cbb24@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602591.
+ TcsSection_4078727
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Whispers in the Woods (U)
+DTSTART;TZID=Europe/London:20261219T130000
+DTEND;TZID=Europe/London:20261219T143300
+UID:8c70fbe49bc2d37d84d654e2f9a446edc84985d8@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602593.
+ TcsSection_851
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Whispers in the Woods (U)
+DTSTART;TZID=Europe/London:20261222T151000
+DTEND;TZID=Europe/London:20261222T164300
+UID:0948ad7a4cbe37cf9c63f4cdbd3ac3046129b844@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602599.
+ TcsSection_851
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Whispers in the Woods (U)
+DTSTART;TZID=Europe/London:20261223T163000
+DTEND;TZID=Europe/London:20261223T180300
+UID:2d5babc0ad52bd6ba3e2863143f940bf74d5f6b7@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602601.
  TcsSection_4078727
 END:VEVENT
 BEGIN:VEVENT
@@ -2147,6 +3577,28 @@ DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
 LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14549449.
+ TcsSection_528
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:You Can See Everything (15)
+DTSTART;TZID=Europe/London:20261222T130000
+DTEND;TZID=Europe/London:20261222T155400
+UID:cc03d2393ddb5d183bdfb65549f22228b88beac5@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602656.
+ TcsSection_4075334
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:You Can See Everything (15)
+DTSTART;TZID=Europe/London:20261223T184500
+DTEND;TZID=Europe/London:20261223T213900
+UID:23b41b6b277fcaab0025b4bff858aa15b298e606@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602658.
  TcsSection_528
 END:VEVENT
 END:VCALENDAR
