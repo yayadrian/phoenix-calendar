@@ -5,6 +5,17 @@ X-WR-CALNAME:Phoenix Leicester — What’s On
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 SUMMARY:Boxing Day Classic: The Lady Eve (U)
+DTSTART;TZID=Europe/London:20261226T123000
+DTEND;TZID=Europe/London:20261226T140400
+UID:b548331482762c27f9d975d2a2fc8c3b9ea72654@phoenix-leicester
+DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
+LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
+URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
+ .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14677291.
+ TcsSection_4075334
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boxing Day Classic: The Lady Eve (U)
 DTSTART;TZID=Europe/London:20261226T154500
 DTEND;TZID=Europe/London:20261226T171900
 UID:2c9ef4fad7d4c52af9024e6e9925b496164086ae@phoenix-leicester
@@ -278,39 +289,6 @@ LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14456748.
  TcsSection_851
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three (12A)
-DTSTART;TZID=Europe/London:20261223T130000
-DTEND;TZID=Europe/London:20261223T152000
-UID:f70de8db797c312d16c90927c842927f3e752183@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14238876.
- TcsSection_4075334
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three (12A)
-DTSTART;TZID=Europe/London:20261223T163000
-DTEND;TZID=Europe/London:20261223T185000
-UID:d6da5262f5852ecb013af24cad9507c024b684e2@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14238874.
- TcsSection_4075334
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three (12A)
-DTSTART;TZID=Europe/London:20261223T194500
-DTEND;TZID=Europe/London:20261223T220500
-UID:fd8e2ecf8f497c54c2cfe10e41571ef1fabf21ec@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14238878.
- TcsSection_4075334
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three (12A)
@@ -709,17 +687,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  TcsSection_528
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Everybody Digs Bill Evans (15)
-DTSTART;TZID=Europe/London:20261223T190000
-DTEND;TZID=Europe/London:20261223T204200
-UID:8e8df296c75d566f7340cbf60c649dcbeb96e776@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602640.
- TcsSection_4078727
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ghost School + Director Q&A (18)
 DTSTART;TZID=Europe/London:20270128T193000
 DTEND;TZID=Europe/London:20270128T205800
@@ -1028,39 +995,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  TcsSection_974
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:It’s a Wonderful Life – 4K 80th Anniversary (U)
-DTSTART;TZID=Europe/London:20261223T123000
-DTEND;TZID=Europe/London:20261223T144000
-UID:f36d1f751e6df9eff6ba9989c6572035c42bffc4@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14367204.
- TcsSection_528
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:It’s a Wonderful Life – 4K 80th Anniversary (U)
-DTSTART;TZID=Europe/London:20261223T171500
-DTEND;TZID=Europe/London:20261223T192500
-UID:a8470e9d26cbfd30b96051779951c153ebbc6ce3@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14238917.
- TcsSection_851
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:It’s a Wonderful Life – 4K 80th Anniversary (U)
-DTSTART;TZID=Europe/London:20261226T123000
-DTEND;TZID=Europe/London:20261226T144000
-UID:f2875c13d74ce3c8654e52df8e385fc268e06134@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14237397.
- TcsSection_4075334
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ken Russell’s The Devils – 4K Restoration (18)
 DTSTART;TZID=Europe/London:20270102T143000
 DTEND;TZID=Europe/London:20270102T162400
@@ -1237,17 +1171,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  TcsSection_851
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Merry Christmas Aubrey Flint (PG)
-DTSTART;TZID=Europe/London:20261223T123000
-DTEND;TZID=Europe/London:20261223T140800
-UID:ccadaac8f3ec6df782bf0de6d084dfe9e85d1d1d@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14238929.
- TcsSection_851
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:MET: La Fanciulla del West TBC (TBC)
 DTSTART;TZID=Europe/London:20270123T180000
 DTEND;TZID=Europe/London:20270123T211500
@@ -1411,28 +1334,6 @@ LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14559334.
  TcsSection_528
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nuisance Bear (PG)
-DTSTART;TZID=Europe/London:20261223T150000
-DTEND;TZID=Europe/London:20261223T162900
-UID:6e3c66766237eb6bd63bd86db6460a6c6a1b58c6@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14456615.
- TcsSection_851
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Once Upon a Time in Harlem (18)
-DTSTART;TZID=Europe/London:20261223T130000
-DTEND;TZID=Europe/London:20261223T144000
-UID:eeece5b278cdc8386ca63c3a38df406152ff16b3@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14238941.
- TcsSection_4078727
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Paper Tiger (15)
@@ -3548,17 +3449,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Holdovers (15)
-DTSTART;TZID=Europe/London:20261223T201500
-DTEND;TZID=Europe/London:20261223T222800
-UID:e3c0200c22ab344ff14bcdb33f9d78d7e029d5c9@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14238949.
- TcsSection_851
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Holdovers (15)
 DTSTART;TZID=Europe/London:20261226T183000
 DTEND;TZID=Europe/London:20261226T204300
 UID:a12b3824da725c7f762bdcf7944479f0c9544031@phoenix-leicester
@@ -3611,17 +3501,6 @@ LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14456744.
  TcsSection_4075334
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Polar Express (U)
-DTSTART;TZID=Europe/London:20261223T153000
-DTEND;TZID=Europe/London:20261223T171000
-UID:8e01673d60c3e746a9938fcafcf51ff806fbec28@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14238967.
- TcsSection_528
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Stories We Carry – Short Film Double Bill + Q&A (18)
@@ -3778,17 +3657,6 @@ URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  TcsSection_528
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Whispers in the Woods (U)
-DTSTART;TZID=Europe/London:20261223T163000
-DTEND;TZID=Europe/London:20261223T180300
-UID:2d5babc0ad52bd6ba3e2863143f940bf74d5f6b7@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602601.
- TcsSection_4078727
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Wild Horse Nine (15)
 DTSTART;TZID=Europe/London:20270102T164500
 DTEND;TZID=Europe/London:20270102T184300
@@ -3886,17 +3754,6 @@ LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
 URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
  .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14456712.
  TcsSection_4078727
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:You Can See Everything (15)
-DTSTART;TZID=Europe/London:20261223T184500
-DTEND;TZID=Europe/London:20261223T213900
-UID:23b41b6b277fcaab0025b4bff858aa15b298e606@phoenix-leicester
-DESCRIPTION:Leicester's Independent Cinema\, Art Centre and Café Bar
-LOCATION:Phoenix\, 4 Midland Street\, Leicester LE1 1TG
-URL:https://tickets.phoenix.org.uk/PhoenixCinemaLeicester.dll/TSelectItems
- .waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_14602658.
- TcsSection_528
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:You Can See Everything (15)
